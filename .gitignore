@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# 大文件不进仓库
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.pkl
+*.npz
+*.npy
+*.h5
+*.mp4
+*.wav
+*.zip
+*.whl
+.env
